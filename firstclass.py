@@ -1,6 +1,19 @@
 print("Hello World")
 # git init - initialize git
+#git status
+#git add .
+# git commit -m "message"
+#git remote -v
 # git remote add origin "repo url"
+#git branch -M main
+#git push -u origin main
+#git pull origin main --allow-unrelated-histories - IF I INITIALIZED WITH A README FILE FROM BEGINNING
+# press esc then ":wq" if stuck in vim
+
+## For when you have already initialized git and want to push changes
+#git add .
+#git commit -m "Describe your changes"
+#git push
 
 # git commit -m "message"
 # git 
